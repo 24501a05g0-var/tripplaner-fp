@@ -1,1 +1,4 @@
 # tripplaner-fp
+
+HEY PEOPLE,
+LETS LEARN #GIT WITN OPEN SOURCE
